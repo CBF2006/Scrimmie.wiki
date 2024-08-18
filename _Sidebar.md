@@ -1,6 +1,5 @@
 Scrimmie
 * [Overview](https://github.com/CBF2006/Scrimmie/wiki#overview)
-* Multi-Language Support
 * Readying Up
 * Map Completion
 * Spectator Scoreboard
