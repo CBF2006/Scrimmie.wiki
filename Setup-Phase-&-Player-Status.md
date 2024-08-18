@@ -20,11 +20,12 @@ Adding time while your team is ready will unready your team
 
 ***
 
-## Code
-
-![image](https://github.com/user-attachments/assets/8ea2a7bb-2cef-40f8-9138-a734d9e2878d)
-
-MatchDelayAmount = Added Setup Time
-
 # Readying your Team
+
+In Scrimmie, any player can ready your whole team. There is no captain or individual readying system
+
+To Ready: Press **Crouch (Ctrl) + Interact (F)**
+
+![2357570_20240818180858_1](https://github.com/user-attachments/assets/20f62c17-66b9-429d-a71b-46c8162f0f03)
+
 
