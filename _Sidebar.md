@@ -11,6 +11,6 @@ Configuration
 * Workshop Settings
 
 For Developers
-* Prerequisites
+* [Prerequisites](https://github.com/CBF2006/Scrimmie/wiki/Prerequisites)
 * [Credits](https://github.com/CBF2006/Scrimmie/wiki#credits)
 
