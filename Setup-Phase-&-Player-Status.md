@@ -28,4 +28,4 @@ To Ready: Press **Crouch (Ctrl) + Interact (F)**
 
 ![2357570_20240818180858_1](https://github.com/user-attachments/assets/20f62c17-66b9-429d-a71b-46c8162f0f03)
 
-
+## Ready Confirmation
