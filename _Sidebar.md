@@ -1,6 +1,6 @@
 Scrimmie
 * [Overview](https://github.com/CBF2006/Scrimmie/wiki#overview)
-* Readying Up
+* [Readying Up](https://github.com/CBF2006/Scrimmie/wiki/Adding-Time-&-Readying-your-Team)
 * Map Completion
 * Spectator Scoreboard
 * Player Status
