@@ -1,6 +1,7 @@
 Scrimmie
 * [Overview](https://github.com/CBF2006/Scrimmie/wiki#overview)
-* [Setup Phase & Player Status](https://github.com/CBF2006/Scrimmie/wiki/Setup-Phase-&-Player-Status)
+* [Setup Phase](https://github.com/CBF2006/Scrimmie/wiki/Setup-Phase-&-Player-Status)
+* [Player Status]()
 * Map Completion
 * Spectator Scoreboard
 * Player Status
